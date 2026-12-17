@@ -40,3 +40,8 @@
 ## 🚀 Quick Start
 
 ### Build
+
+
+---
+
+More of my GPU and LLM systems work: [github.com/aditii010](https://github.com/aditii010)
